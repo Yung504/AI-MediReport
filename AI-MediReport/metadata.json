@@ -1,0 +1,6 @@
+{
+  "name": "AI MediReport",
+  "description": "Translate complex medical reports, prescriptions, and lab results into simple, reassuring, and easy-to-understand layman language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
